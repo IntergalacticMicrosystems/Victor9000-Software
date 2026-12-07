@@ -4,3 +4,4 @@ mem/obj/
 *.map
 *.err
 *.lst
+__pycache__/
